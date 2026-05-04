@@ -1,0 +1,4 @@
+playwright
+pgeocode
+beautifulsoup4
+requests
